@@ -1,0 +1,13 @@
+#N canvas 34 65 780 508 12;
+#X obj 48 185 print;
+#X obj 47 94 bng 19 250 50 0 empty empty empty 0 -10 0 12 #fcfcfc #000000 #000000;
+#X obj 355 187 print;
+#X obj 354 96 bng 19 250 50 0 empty empty empty 0 -10 0 12 #fcfcfc #000000 #000000;
+#X obj 39 35 param-example /group4;
+#X obj 353 146 pdchoco/param_get /group4/beta;
+#X obj 46 144 pdchoco/param_get /group4/alpha;
+#X text 30 7 Description : Get the value of a param.;
+#X connect 1 0 6 0;
+#X connect 3 0 5 0;
+#X connect 5 0 2 0;
+#X connect 6 0 0 0;

@@ -1,0 +1,16 @@
+#N canvas 684 288 621 473 12;
+#X obj 251 213 pdchoco/volume~;
+#A saved 1;
+#X text 53 27 Description : Controls the volume of a signal.;
+#X text 50 70 Last volume value is stored when patcher is saved.;
+#X msg 371 144 volume \$1;
+#X floatatom 373 119 5 0 0 0 - - - 0;
+#X text 415 122 volume 0 to 1;
+#X obj 253 288 pdchoco/out~;
+#X obj 156 126 osc~ 220;
+#X connect 0 0 6 0;
+#X connect 0 1 6 1;
+#X connect 3 0 0 0;
+#X connect 4 0 3 0;
+#X connect 7 0 0 0;
+#X connect 7 0 0 1;

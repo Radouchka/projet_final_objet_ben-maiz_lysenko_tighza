@@ -1,0 +1,61 @@
+﻿PROJET OBJET
+
+Contenu
+  arduino/   Programme Nano R4, configuration PlatformIO et bibliothèques utilisées.
+  pd/        Relais Pure Data, bibliothèque pdchoco et bibliothèque comport.
+  unity/     Projet Unity complet, modèles, textures, scripts, scènes et réglages.
+
+Installation sur un autre ordinateur
+
+1. Extraire entièrement projet_objet.zip avant d’ouvrir les fichiers.
+2. Installer Unity Hub et Unity 2022.3.62f3. Ajouter le dossier unity comme projet
+   existant. Le premier chargement reconstruit les fichiers de travail de Unity.
+   Une connexion Internet peut être nécessaire pour les packages Unity.
+3. Installer Pure Data. La version utilisée pour ce projet est Pd 0.56.2 sous
+   Windows 64 bits. Les versions Windows de comport sont incluses et se trouvent
+   aussi à côté du patch pour être chargées automatiquement. Sous macOS ou Linux,
+   installer la version de comport adaptée au système avec l’outil de recherche
+   d’objets externes de Pure Data. pdchoco est déjà fourni dans le dossier pd.
+4. Pour téléverser le programme Arduino, installer VS Code avec PlatformIO et Git.
+   Ouvrir le dossier arduino dans VS Code. PlatformIO installe la plateforme
+   Renesas RA et ses outils si nécessaire, ce qui demande une connexion Internet.
+   Les bibliothèques utilisées sont incluses dans .pio/libdeps/nano_r4.
+
+Lancer le projet
+
+1. Brancher la Nano R4 par USB. Si elle contient déjà le programme final,
+   un nouveau téléversement n’est pas nécessaire. Sinon, utiliser Upload dans
+   PlatformIO. Fermer la liaison série dans Pure Data avant de téléverser.
+2. Ouvrir pd/relais_vault.pd dans Pure Data.
+3. Le patch est actuellement réglé sur COM5 à 115200 bauds. Sur un autre
+   ordinateur, cliquer sur devices et lire la liste dans la console Pure Data.
+   Dans le message « close, open 5, baud 115200, dtr 1 », remplacer 5 par l’index
+   correspondant à la Nano, puis cliquer sur ce message pour ouvrir la liaison.
+   Le numéro de port dépend de l’ordinateur.
+4. Dans Unity, ouvrir Assets/Scenes/Puzzle.unity et appuyer sur Play.
+   Les trois étapes du puzzle conduisent automatiquement à Cadenas.unity.
+
+Commandes du montage final
+  D2         Bouton de validation.
+  D3         Lumière intégrée au bouton pendant le maintien.
+  D9         DEL séparée, avec sa résistance en série.
+  A3         Lecture de la photorésistance du montage.
+  I2C        Module M5Stack Unit Encoder.
+
+Le puzzle se commande avec la photorésistance et le bouton.
+Le cadenas se commande avec l’encodeur et le bouton.
+Les flèches haut/bas et la barre espace restent disponibles dans le puzzle.
+La barre espace permet aussi de valider un chiffre du cadenas.
+
+Communication locale
+  Nano vers Pure Data par USB série, 115200 bauds, OSC encodé en SLIP.
+  Pure Data vers Unity sur 127.0.0.1, UDP 8001.
+  Unity vers Pure Data sur 127.0.0.1, UDP 8000.
+  Lancer une seule instance du relais et une seule partie sur ces ports.
+
+État livré
+  Les scripts, les scènes et le patch reprennent les fichiers finaux du projet.
+  Les caches Unity et les fichiers temporaires sont reconstruits à l’ouverture.
+  Sources/lock.af est le fichier graphique source du projet.
+  Les crédits du modèle 3D sont dans unity/Assets/Models/TumblerLock/Credits.txt.
+  Les licences des bibliothèques accompagnent leurs fichiers.

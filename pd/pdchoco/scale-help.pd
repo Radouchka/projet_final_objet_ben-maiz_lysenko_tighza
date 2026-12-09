@@ -1,0 +1,12 @@
+#N canvas 180 217 582 243 12;
+#X floatatom 75 94 5 0 0 0 - - - 0;
+#X floatatom 74 158 5 0 0 0 - - - 0;
+#X text 305 107 Argument 1 : Input minimum;
+#X text 305 126 Argument 2 : Input maximum;
+#X text 304 145 Argument 3 : Output minimum;
+#X text 303 165 Argument 4 : Output maximum;
+#X text 303 88 All arguments are required.;
+#X text 53 27 Description : Scales an output range to an input range.;
+#X obj 74 126 pdchoco/scale 0 127 0 1;
+#X connect 0 0 8 0;
+#X connect 8 0 1 0;

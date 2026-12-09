@@ -1,0 +1,8 @@
+#N canvas 34 65 500 372 12;
+#X obj 105 76 bng 19 250 50 0 empty empty empty 0 -10 0 12 #fcfcfc #000000 #000000;
+#X obj 105 228 print collected;
+#X obj 104 157 pdchoco/param_collect;
+#X obj 111 311 param-example /group3;
+#X text 69 36 Description : Output all params and their values;
+#X connect 0 0 2 0;
+#X connect 2 0 1 0;

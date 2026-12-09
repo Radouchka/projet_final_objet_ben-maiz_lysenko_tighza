@@ -1,0 +1,16 @@
+#N canvas 242 71 580 286 12;
+#X floatatom 83 212 5 0 0 0 - - - 0;
+#X msg 83 120 0;
+#X msg 118 120 1;
+#X obj 83 178 pdchoco/increment -1 1;
+#X floatatom 281 215 5 0 0 0 - - - 0;
+#X msg 281 123 0;
+#X msg 316 123 1;
+#X obj 281 181 pdchoco/increment -0.5 0.5;
+#X text 49 31 Description: Increment or decrement a value. On a 0 \, it decrements. On any other value \, it increments.;
+#X connect 1 0 3 0;
+#X connect 2 0 3 0;
+#X connect 3 0 0 0;
+#X connect 5 0 7 0;
+#X connect 6 0 7 0;
+#X connect 7 0 4 0;

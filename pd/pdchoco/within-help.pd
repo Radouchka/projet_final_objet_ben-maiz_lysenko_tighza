@@ -1,0 +1,10 @@
+#N canvas 666 137 545 237 12;
+#X obj 44 110 pdchoco/within 10 30;
+#X floatatom 44 66 5 0 0 0 - - - 0;
+#X floatatom 44 144 5 0 0 0 - - - 0;
+#X text 33 9 Description: Outputs 1 if the input is within the range. Outputs 0 otherwise. Only outputs on a change.;
+#X text 215 105 Argument 1 : the range minimum.;
+#X text 214 124 Argument 2 : the range maximum.;
+#X text 216 85 All arguments are required.;
+#X connect 0 0 2 0;
+#X connect 1 0 0 0;

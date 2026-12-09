@@ -1,25 +1,15 @@
-# Cadenas Mysterieux
-L'idée principale consiste à déverrouiller un coffre grâce à des énigmes sous forme de mini-jeux. Deux puzzles doivent être résolus afin d'obtenir les différentes parties du code nécessaires pour ouvrir le coffre.
+# VAULT
 
-## Scène puzzle
-Il y a 3 chiffres à trouver. Chaque puzzle réussit révèle le code nécessaire pour débloquer le prochain puzzle.
-### technologies utilisée
-1- Le bouton : permet de valider le puzzle.
-2- Le slider : permet de trouver les elements du puzzle.
+Projet d’objet interactif réalisé par Ben-Maiz, Lysenko et Tighza.
+La photorésistance et le bouton commandent le puzzle. L’encodeur et le bouton commandent le cadenas 3D.
 
-Concept visuelle :
-- 1er puzzle : utiliser le slider pour trouver le premier chiffre.
--
-- 
-## Scène cadenas
-La transition entre la scène du puzzle à la scene du cadenas se fera automatiquement lorsque l'utilisateur à débloquer les 3 puzzle.
+- [Code Arduino](https://github.com/Radouchka/projet_final_objet_ben-maiz_lysenko_tighza/tree/main/arduino)
+- [Projet et code Unity](https://github.com/Radouchka/projet_final_objet_ben-maiz_lysenko_tighza/tree/main/unity)
+- [Relais Pure Data](https://github.com/Radouchka/projet_final_objet_ben-maiz_lysenko_tighza/tree/main/pd)
 
-### technologies utilisée
-1- L'encodeur : permet de décoder le cadenas
+Le projet utilise une Arduino Nano R4, PlatformIO, Pure Data et Unity 2022.3.62f3.
+Les instructions d’installation et de lancement se trouvent dans [LIRE_MOI.txt](LIRE_MOI.txt).
+La partie commence dans `unity/Assets/Scenes/Puzzle.unity`, puis passe automatiquement à `Cadenas.unity`.
 
-Concept visuelle:
-- Dans la scène, le UI sera affiché de la meme facon que l'exercice "unlock"
-- Les chiffres trouvé dans la scène puzzle sera afficher sur le UI de la scène cadenas
-
-
-
+Les crédits du modèle 3D se trouvent dans [Credits.txt](unity/Assets/Models/TumblerLock/Credits.txt).
+Les licences des bibliothèques accompagnent leurs fichiers.

@@ -1,0 +1,9 @@
+#N canvas 586 149 539 300 12;
+#X obj 83 215 print i;
+#X msg 83 85 10;
+#X text 51 31 Description : iterates a number of times.;
+#X text 209 145 Inlet : number of iterations;
+#X text 210 164 Outlet : iteration number (starts from 0);
+#X obj 83 145 pdchoco/iterator;
+#X connect 1 0 5 0;
+#X connect 5 0 0 0;

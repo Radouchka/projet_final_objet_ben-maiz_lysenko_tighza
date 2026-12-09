@@ -1,0 +1,13 @@
+#N canvas 709 428 737 420 12;
+#X floatatom 160 103 5 0 0 0 - - - 0;
+#X obj 160 196 pdchoco/console_log;
+#A saved 1;
+#X floatatom 455 121 5 0 0 0 - - - 0;
+#X obj 456 197 pdchoco/console_log;
+#A saved 1;
+#X msg 222 118 log this;
+#X text 160 14 Description : When enabled \, logs any input to the console with a unique ID.;
+#X text 158 52 The enabled state is saved with the patch.;
+#X connect 0 0 1 0;
+#X connect 2 0 3 0;
+#X connect 4 0 1 0;

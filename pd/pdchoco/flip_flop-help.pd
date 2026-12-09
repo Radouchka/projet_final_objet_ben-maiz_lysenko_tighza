@@ -1,0 +1,11 @@
+#N canvas 34 65 1069 1073 12;
+#X obj 181 237 tgl 19 0 empty empty empty 0 -10 0 12 #fcfcfc #000000 #000000 0 1;
+#X obj 181 208 pdchoco/flip_flop;
+#X msg 214 94 1;
+#X msg 181 94 0;
+#X text 249 93 Only an input of 0 followed by an input of not 0 will toggle the state;
+#X text 170 8 Description: Toggles between 0 and 1 when it receives any non-zero value after a 0;
+#X text 165 47 Outputs only when the flip-flop state changes.;
+#X connect 1 0 0 0;
+#X connect 2 0 1 0;
+#X connect 3 0 1 0;

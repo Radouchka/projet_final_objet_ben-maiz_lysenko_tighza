@@ -1,0 +1,18 @@
+#N canvas 442 187 736 438 12;
+#X obj 92 36 inlet;
+#X obj 93 394 outlet;
+#X obj 94 71 != 0;
+#X obj 94 116 sel 0 1;
+#X obj 98 206 +;
+#X obj 114 263 t f f;
+#X obj 69 159 f \$1;
+#X obj 130 154 f \$2;
+#X connect 0 0 2 0;
+#X connect 2 0 3 0;
+#X connect 3 0 6 0;
+#X connect 3 1 7 0;
+#X connect 4 0 5 0;
+#X connect 5 0 1 0;
+#X connect 5 1 4 1;
+#X connect 6 0 4 0;
+#X connect 7 0 4 0;

@@ -1,0 +1,3 @@
+#N canvas 55 404 568 300 12;
+#X obj 56 84 pdchoco/out~;
+#X text 53 27 Description : Outputs to the stereo dac and displays a VU of input signal;

@@ -1,0 +1,8 @@
+#N canvas 85 380 908 717 12;
+#X text 63 27 Description : Read a sound file into a sample.;
+#X obj 72 190 pdchoco/sample~ \$0-sample;
+#X text 355 124 See :;
+#X obj 410 157 pdchoco/sample_play~;
+#X obj 410 187 pdchoco/sample_loop~;
+#X msg 73 151 read pdchoco/clap.wav;
+#X connect 5 0 1 0;

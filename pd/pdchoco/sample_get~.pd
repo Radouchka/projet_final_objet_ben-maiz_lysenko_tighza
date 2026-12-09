@@ -1,0 +1,15 @@
+#N canvas 990 293 1229 873 12;
+#X obj 77 19 inlet;
+#X obj 118 583 outlet info;
+#X msg 81 161 0;
+#X text 57 619 samples \, sample rate \, header size \, channels \, bytes \, endianness;
+#X obj 814 622 outlet tables;
+#X obj 79 223 text get \$1-info;
+#X obj 81 259 list split 6;
+#X msg 460 430 list \$1 \$2;
+#X connect 0 0 2 0;
+#X connect 2 0 5 0;
+#X connect 5 0 6 0;
+#X connect 6 0 1 0;
+#X connect 6 1 7 0;
+#X connect 7 0 4 0;

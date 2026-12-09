@@ -1,0 +1,48 @@
+## Abstractions
+
+- `pdchoco/accum~`: Accumulates a signal.
+- `pdchoco/artnet_pack`: Simple implementation of Art-Net protocol
+- `pdchoco/ascii_parse`: Converts incoming ASCII bytes to Pd messages.
+- `pdchoco/bit_get`: Get the bit at and index starting from the right most bit (index 0 = right most bit).
+- `pdchoco/console_log`: When enabled, logs any input to the console with a unique ID.
+- `pdchoco/edge_trigger`: Outputs a bang when a number arrives to or leaves 0
+- `pdchoco/either`: Input bang either goes out left or right outlet as set by right inlet (0: left, 1: right).
+- `pdchoco/flip_flop`: Toggles between 0 and 1 when it receives any non-zero value after a 0
+- `pdchoco/f~`: Converts a float message to a signal, like sig~, but with a ramp (to avoid clicks)
+- `pdchoco/hsl_to_rgb`: Convert Hue(0-360) Saturation (0-100) Lightness (0-100) color to RGB.
+- `pdchoco/increment`: Increment or decrement a value. On a 0, it decrements. On any other value, it increments.
+- `pdchoco/iterator`: iterates a number of times.
+- `pdchoco/list_accum`: Accumulates in a list all items received until a bang that outputs the contents and clears the list.
+- `pdchoco/list_accum_lastx`: Accumulates in a list X last items received.
+- `pdchoco/list_iterator`: Iterates the items of a list.
+- `pdchoco/list_iterator_delayed`: Iterates the items of a list with a delay between each.
+- `pdchoco/matches_start_of`: Checks if all the characters of the input match the start of the reference. Requires PD version >= 0.55-2
+- `pdchoco/message_looper`: Records any type of message in time and loops them.
+- `pdchoco/modulo`: Math modulo instead of programmer's modulo (%).
+- `pdchoco/once`: Allows a single bang to pass. Allows another one each time a bang is received at the right inlet.
+- `pdchoco/once_ready`: Allows a single bang to pass if a bang is received at the right inlet before.
+- `pdchoco/osc_formatter`: Easily test OSC messages.
+- `pdchoco/out~`: Outputs to the stereo dac and displays a VU of input signal
+- `pdchoco/pan~`: Controls the pan of a stereo signal.
+- `pdchoco/param_collect`: Output all params and their values
+- `pdchoco/param_float`: A float parameter
+- `pdchoco/param_forward`: Sends a value to a param.
+- `pdchoco/param_get`: Get the value of a param.
+- `pdchoco/param_storage`: Write and read params to and from a file.
+- `pdchoco/sample_get~`: Get a loaded sample's information and tables.
+- `pdchoco/sample_loop~`: Loops a loaded sample.
+- `pdchoco/sample_play~`: Play a loaded sample
+- `pdchoco/sample~`: Read a sound file into a sample.
+- `pdchoco/scale`: Scales an output range to an input range.
+- `pdchoco/scope`: Displays input values in a graphical "scope".
+- `pdchoco/serial`: Serial port (comport) interface.
+- `pdchoco/skipped_integers`: Outputs input integers and the integers between two successive inputs if some were skipped.
+- `pdchoco/slip_pack`: Packs a list of bytes into a SLIP message.
+- `pdchoco/slip_parse`: Parses a SLIP message into a list of bytes.
+- `pdchoco/stream`: Generates a constant float stream
+- `pdchoco/stream_flip_flop`: Outputs the value of the internal flip-flop.
+- `pdchoco/stream_smooth`: Smooth the changes in a stream of floats.
+- `pdchoco/stream_threshold`: Outputs 1 when the input goes over the high limit and 0 when the input goes under the low limit.
+- `pdchoco/stream_variation`: Outputs the variation between two successive values of a stream of floats.
+- `pdchoco/volume~`: Controls the volume of a signal.
+- `pdchoco/within`: Outputs 1 if the input is within the range. Outputs 0 otherwise. Only outputs on a change.

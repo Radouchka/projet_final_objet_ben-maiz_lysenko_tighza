@@ -1,0 +1,5 @@
+#N canvas 61 486 450 300 12;
+#X obj 66 99 pdchoco/serial;
+#A saved 115200 0;
+#X text 50 19 Description : Serial port (comport) interface.;
+#X text 53 45 Baud and port are stored with parcher.;

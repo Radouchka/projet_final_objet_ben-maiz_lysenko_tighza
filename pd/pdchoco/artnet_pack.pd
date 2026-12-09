@@ -1,0 +1,53 @@
+#N canvas 121 159 1161 602 12;
+#X text 701 88 Art-Net;
+#X msg 815 182 0 14;
+#X msg 825 131 0 80;
+#X msg 807 241 0;
+#X msg 827 328 2 0;
+#X msg 828 86 65 114 116 45 78 101 116 0;
+#X text 674 126 OpCode DMX 0x5000;
+#X msg 817 269 0;
+#X msg 819 295 0;
+#X text 622 298 high universe (not used);
+#X text 636 269 low universe 0-256;
+#X text 666 241 physical 0x00;
+#X text 673 212 sequence 0-256;
+#X msg 814 215 0;
+#X text 664 173 ProtVersion (14):;
+#X text 645 496 char ID[8] \; //"Art-Net"UInt16 OpCode \; // See Doc. Table 1 - OpCodes eg. 0x5000 OpOutput / OpDmxUInt16 version \; // 0x0e00 (aka 14)UInt8 seq \; // monotonic counterUInt8 physical \; // 0x00UInt8 subUni \; // low universe (0-255)UInt8 net \; // high universe (not used)UInt16 length \; // data length (2 - 512)uint8_t data[512] \; // universe data, f 83;
+#X text 674 330 length (2-512);
+#X text 616 397 +info:;
+#X msg 70 294 65 114 116 45 78 101 116 0 0 80 0 14 0 0 \$1 0 \$2 \$3;
+#X text 161 250 universe length*256 length;
+#X obj 71 249 pack 0 0 0;
+#X obj 89 66 t l l;
+#X obj 86 102 list length;
+#X obj 112 177 / 256;
+#X obj 108 211 int;
+#X obj 165 175 % 256;
+#X obj 100 400 outlet;
+#X obj 95 341 list append;
+#X text 659 53 Art-Net packet format;
+#X text 640 422 http://www.artisticlicence.com/WebSiteMaster/User%20Guides/art-net.pdf;
+#X obj 84 130 t b f f;
+#X obj 351 16 inlet universe;
+#X obj 83 12 inlet data;
+#X obj 353 47 clip 0 255;
+#X obj 64 170 i \$1;
+#X text 67 437 Based on code by poperbu 2017 http://musa.poperbu.net;
+#X connect 18 0 27 0;
+#X connect 20 0 18 0;
+#X connect 21 0 22 0;
+#X connect 21 1 27 1;
+#X connect 22 0 30 0;
+#X connect 23 0 24 0;
+#X connect 24 0 20 1;
+#X connect 25 0 20 2;
+#X connect 27 0 26 0;
+#X connect 30 0 34 0;
+#X connect 30 1 23 0;
+#X connect 30 2 25 0;
+#X connect 31 0 33 0;
+#X connect 32 0 21 0;
+#X connect 33 0 34 1;
+#X connect 34 0 20 0;
